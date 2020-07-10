@@ -5,15 +5,15 @@
 ##### Ans -Cloud computing is the on-demand delivery of IT resources over the Internet with pay-as-you-go pricing model. Instead of buying, owning, and maintaining physical data centers and servers, you can access technology services, such as computing power, storage, and databases, on an as-needed basis from a cloud provider like Amazon Web Services (AWS).
 
 ###Q 3 Advantages of cloud.
-##### Ans-
-1.Agility
+Ans-
+      1. Agility
           The cloud gives you easy access to a broad range of technologies so that you can innovate faster and build nearly anything that you can imagine. You can quickly spin up resources as you need them–from infrastructure services, such as compute, storage, and databases, to Internet of Things, machine learning, data lakes and analytics, and much more.
           You can deploy technology services in a matter of minutes, and get from idea to implementation several orders of magnitude faster than before. This gives you the freedom to experiment, test new ideas to differentiate customer experiences, and transform your business.
 
-2.Elasticity
+     2. Elasticity
           With cloud computing, you don’t have to over-provision resources up front to handle peak levels of business activity in the future. Instead, you provision the amount of resources that you actually need. You can scale these resources up or down to instantly to grow and shrink capacity as your business needs change. 
 
-3.Cost savings
+     3. Cost savings
           The cloud allows you to trade capital expenses (such as data centers and physical servers) for variable expenses, and only pay for IT as you consume it. Plus, the variable expenses are much lower than what you would pay to do it yourself because of the economies of scale. 
           
 4.Deploy globally in minutes
@@ -34,8 +34,7 @@
  #####Ans - Amazon Elastic Compute Cloud (Amazon EC2) is a web service that provides secure, resizable compute capacity in the cloud. It is designed to make web-scale cloud computing easier for developers. Amazon EC2’s simple web service interface allows you to obtain and configure capacity with minimal friction.
 
 ### Q 6. What is difference between Cloud and Server?
-##### Ans - Expanding storage in the cloud environment does not incur any downtime. Dedicated servers also take more time and resources to change processors without maintenance downtime. Websites hosted on a single server that requires additional processing capabilities require a total migration or networking with another server.
-
-Normal servers, in fact, refers to the regular physical technology you're installing somewhere in the room, while cloud server is perceived as an online system able to store a large amount of data, deliver software services, balance loading time, automate business process and operations, and allow enough customization for the user to make the desired changes. Super heroes, almost. With a normal server in place, such possibilities won't be present.
+ Ans - Expanding storage in the cloud environment does not incur any downtime. Dedicated servers also take more time and resources to change processors without maintenance downtime. Websites hosted on a single server that requires additional processing capabilities require a total migration or networking with another server.
+            Normal servers, in fact, refers to the regular physical technology you're installing somewhere in the room, while cloud server is perceived as an online system able to store a large amount of data, deliver software services, balance loading time, automate business process and operations, and allow enough customization for the user to make the desired changes. Super heroes, almost. With a normal server in place, such possibilities won't be present.
 
 
